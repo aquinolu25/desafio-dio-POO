@@ -1,3 +1,4 @@
+import br.com.luiz.desafio.dominio.Conteudo;
 import br.com.luiz.desafio.dominio.Curso;
 import br.com.luiz.desafio.dominio.Mentoria;
 
